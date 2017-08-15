@@ -1,8 +1,7 @@
-# Web Developer Resources
-## A miscellaneous list of Interesting Web Development Resources
-A list of useful links, tutorials, videos and gists
+## Full Stack Resources
+Share your favorite references, tutorials, code samples or packages. 
 
-# Table of Contents
+## Contents
 * [Javascript](./Javascript)
     * Reference Books
 * [Security](./Security)
