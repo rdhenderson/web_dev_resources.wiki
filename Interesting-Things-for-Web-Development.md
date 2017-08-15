@@ -15,8 +15,6 @@ A list of useful links, tutorials, videos and gists
 * Tools
     * Git
 # General Javascript
-* https://github.com/getify/You-Dont-Know-JS
-## Asychronous Code
 * [You Don't Know JS](https://blog.patricktriest.com/what-is-async-await-why-should-you-care/)
 * [Eloquent Javascript](http://eloquentjavascript.net/)
 
