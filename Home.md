@@ -14,17 +14,9 @@ A list of useful links, tutorials, videos and gists
     * Redux
 * Tools
     * Git
-# General Javascript
-* [You Don't Know JS](https://blog.patricktriest.com/what-is-async-await-why-should-you-care/)
-* [Eloquent Javascript](http://eloquentjavascript.net/)
 
 # Learning Resources
 [Curated List of Javascript Podcasts](https://docs.google.com/spreadsheets/d/1gIRjeB1Y_AMvtmJsZWl_dNMDJ7lPSIxiVUYyEvrP5P4/edit#gid=1458779204)
-
-# Security
-## User Authentication
-[Problems with User Auth Tutorials](https://hackernoon.com/your-node-js-authentication-tutorial-is-wrong-f1a3bf831a46)
-[Forgot Password Cheat Sheet](https://www.owasp.org/index.php/Forgot_Password_Cheat_Sheet)
 
 # Design/Layout
 
