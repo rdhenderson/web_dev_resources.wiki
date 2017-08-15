@@ -33,10 +33,11 @@ https://tympanus.net/codrops/css_reference/grid/
 
 # React
 
-# Redux
-- A series of fantastic tutorials by Dan Abramov explaining exactly how redux works. A great resource, especially if you've already had some exposure to redux. 
-- https://egghead.io/courses/getting-started-with-redux
-- https://egghead.io/courses/building-react-applications-with-idiomatic-redux
+## Redux
+- [Getting Started with Redux](https://egghead.io/courses/getting-started-with-redux)
+- [Building React App With Idiomatic Redux](https://egghead.io/courses/building-react-applications-with-idiomatic-redux)
+- Redux First Router
+    - [Example](https://github.com/faceyspacey/redux-first-router-codesandbox)
 
 # Misc/Tools
 ## Git
