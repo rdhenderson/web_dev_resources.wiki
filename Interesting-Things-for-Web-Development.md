@@ -14,23 +14,27 @@ A list of useful links, tutorials, videos and gists
     * Redux
 * Tools
     * Git
-
+# General Javascript
+* https://github.com/getify/You-Dont-Know-JS
+## Asychronous Code
+* [You Don't Know JS](https://blog.patricktriest.com/what-is-async-await-why-should-you-care/)
+* [Eloquent Javascript](http://eloquentjavascript.net/)
 
 # Learning Resources
-https://docs.google.com/spreadsheets/d/1gIRjeB1Y_AMvtmJsZWl_dNMDJ7lPSIxiVUYyEvrP5P4/edit#gid=1458779204
+[Curated List of Javascript Podcasts](https://docs.google.com/spreadsheets/d/1gIRjeB1Y_AMvtmJsZWl_dNMDJ7lPSIxiVUYyEvrP5P4/edit#gid=1458779204)
 
 # Security
 ## User Authentication
-https://hackernoon.com/your-node-js-authentication-tutorial-is-wrong-f1a3bf831a46
-https://www.owasp.org/index.php/Forgot_Password_Cheat_Sheet
+[Problems with User Auth Tutorials](https://hackernoon.com/your-node-js-authentication-tutorial-is-wrong-f1a3bf831a46)
+[Forgot Password Cheat Sheet](https://www.owasp.org/index.php/Forgot_Password_Cheat_Sheet)
 
 # Design/Layout
 
 ## Bootstrap
-https://v4-alpha.getbootstrap.com - official reference for bootstrap v4 (currently alpha 6)
+[Bootstrap v4 Alpha reference](https://v4-alpha.getbootstrap.com)
 
 ## Responsive Design
-https://alistapart.com/article/understandingprogressiveenhancement
+[Progressive Enhancement](https://alistapart.com/article/understandingprogressiveenhancement)
 
 ### Css Grid
 https://www.smashingmagazine.com/2017/06/building-production-ready-css-grid-layout/ 
