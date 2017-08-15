@@ -1,6 +1,5 @@
-# Javascript Specific Resources
 
-# Table of Contents
+## Contents
 * Javascript
     * Reference Books
 
