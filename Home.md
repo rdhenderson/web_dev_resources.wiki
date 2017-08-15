@@ -3,7 +3,7 @@
 A list of useful links, tutorials, videos and gists
 
 # Table of Contents
-* [Javascript](/Javascript)
+* [Javascript](./Javascript)
     * Reference Books
 * Security
 * Design/Layout
