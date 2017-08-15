@@ -3,8 +3,8 @@
 A list of useful links, tutorials, videos and gists
 
 # Table of Contents
-* Javascript
-    * Asynchronous Code
+* [Javascript](/Javascript)
+    * Reference Books
 * Security
 * Design/Layout
 * Node
