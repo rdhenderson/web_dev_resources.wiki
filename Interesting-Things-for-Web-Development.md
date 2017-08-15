@@ -7,8 +7,14 @@ A list of useful links, tutorials, videos and gists
     * Asynchronous Code
 * Security
 * Design/Layout
+* Node
+    * Express
 * Frameworks
-* Miscellaneous
+    * React
+    * Redux
+* Tools
+    * Git
+
 
 # Learning Resources
 https://docs.google.com/spreadsheets/d/1gIRjeB1Y_AMvtmJsZWl_dNMDJ7lPSIxiVUYyEvrP5P4/edit#gid=1458779204
