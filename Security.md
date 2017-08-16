@@ -1,5 +1,5 @@
 ## Contents
-* User Authentication
+* [User Authentication](#user-authentication)
 
 ### User Authentication
 * [Problems with User Auth Tutorials](https://hackernoon.com/your-node-js-authentication-tutorial-is-wrong-f1a3bf831a46)
